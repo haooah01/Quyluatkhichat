@@ -7,6 +7,8 @@ Phiên bản `0.1.0` · Khung khái niệm · Ngôn ngữ: Tiếng Việt
 
 > **Trạng thái:** Đây là mô hình đề xuất để tổ chức quan sát và đặt giả thuyết, không phải thang đo tâm lý đã chuẩn hóa, công cụ chẩn đoán hay học thuyết đã được xác nhận. Mức bao phủ ước tính **70–80% cho bản thiết kế khái niệm**; con số này không phải kết quả nghiên cứu hay tỷ lệ chính xác thống kê. Độ tin cậy, giá trị đo lường và khả năng dự báo hiện **chưa được xác lập**.
 
+> **Tài liệu đi kèm:** [THH-DMA-001-PHỤ — Khung vận dụng dựa trên nền quy luật](THH-DMA-001-PHU.md) giữ nguyên bản chính và hướng dẫn dùng các nguyên tắc nền như điểm tựa để nhận định lại từng trường hợp, thay vì áp cứng mô hình.
+
 ## 1. Mục tiêu và phạm vi
 
 THH-DMA hướng tới mô tả một người **phản ứng ra sao, điều tiết thế nào, hành vi thay đổi theo tình huống và thời gian ra sao**, thay vì xếp họ vào một kiểu khí chất duy nhất.
